@@ -1,0 +1,3 @@
+### Q: Last API (https://www.instagram.com/[username]/media/) had mp4 links for video media. New one doesn't. How to get around this problem ?
+
+A: The new one actually just returns the posts and it's thumbnails, that's how ig works now. Once you have the post shortcode use that to hit the proxy again like https://igpi.ga/p/BYrmGN4AWjE/?__a=1 and you should have the mp4 link as video_url, [demo here](https://jsfiddle.net/2rcxz51x/5/).

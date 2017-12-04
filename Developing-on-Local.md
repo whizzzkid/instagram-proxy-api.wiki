@@ -8,3 +8,9 @@ $ npm run dev
 ```
 
 The API will be live on `http://localhost:3000` and since you're running the dev instance it will also give you all errors it encounters while you're working. You can stop the server anytime with `Ctrl-C`. After you're done developing you can change the address to `https://igapi.ga` and everything should work.
+
+To run prod instances:
+
+```
+$ npm run prod
+```
